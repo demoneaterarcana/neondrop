@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="Pulse Runner 04">
+  <defs>
+    <radialGradient id="bg" cx="52%" cy="40%" r="66%">
+      <stop offset="0" stop-color="#ff3d81" stop-opacity=".72"/>
+      <stop offset=".45" stop-color="#6cf4ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#07090f"/>
+    </radialGradient>
+    <linearGradient id="shoe" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#f7f8f4"/>
+      <stop offset=".52" stop-color="#cfd3dc"/>
+      <stop offset="1" stop-color="#6c7688"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="38" stdDeviation="24" flood-color="#000" flood-opacity=".55"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="#07090f"/>
+  <rect width="900" height="1200" fill="url(#bg)"/>
+  <g opacity=".18" stroke="#fff" stroke-width="2">
+    <path d="M120 250h660M90 390h720M70 530h760M110 670h680M160 810h580"/>
+  </g>
+  <g filter="url(#shadow)" transform="translate(0 28)">
+    <path d="M152 670c114-116 219-183 313-201 72 108 154 171 247 188 42 8 75 38 88 78l17 52H182c-40 0-62-47-30-117z" fill="url(#shoe)"/>
+    <path d="M198 761h616l-23 82H173c-38 0-52-50-20-71 12-8 27-11 45-11z" fill="#151b25"/>
+    <path d="M464 469c-42 114-109 183-200 207l153 10c86-29 150-83 194-161-52-14-101-33-147-56z" fill="#151b25"/>
+    <path d="M358 611h188M398 564h130M448 524h104" stroke="#b7ff3c" stroke-width="12" stroke-linecap="round"/>
+    <path d="M609 528c37 57 88 94 153 111" stroke="#ff3d81" stroke-width="16" stroke-linecap="round"/>
+    <path d="M233 843h536" stroke="#6cf4ff" stroke-opacity=".84" stroke-width="10" stroke-linecap="round"/>
+  </g>
+  <circle cx="706" cy="294" r="72" fill="#b7ff3c" opacity=".62"/>
+  <circle cx="208" cy="990" r="96" fill="#6cf4ff" opacity=".16"/>
+</svg>

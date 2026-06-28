@@ -1,0 +1,48 @@
+.text-rotate {
+  display: inline-grid;
+  overflow: hidden;
+  position: relative;
+}
+
+.text-rotate-sr-only {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.text-rotate-visible {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.text-rotate-word {
+  display: inline-flex;
+}
+
+.text-rotate-element {
+  display: inline-block;
+  transition:
+    opacity 180ms ease,
+    transform 360ms cubic-bezier(.16, 1, .3, 1);
+  transition-delay: calc(var(--rotate-index) * 12ms);
+}
+
+.text-rotate.is-exit .text-rotate-element {
+  opacity: 0;
+  transform: translateY(-110%);
+}
+
+.text-rotate.is-enter .text-rotate-element {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.text-rotate-space {
+  white-space: pre;
+}

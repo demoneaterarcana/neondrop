@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Desk to party editorial">
+  <defs>
+    <linearGradient id="e2" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#09070f"/>
+      <stop offset=".5" stop-color="#271229"/>
+      <stop offset="1" stop-color="#071b20"/>
+    </linearGradient>
+    <radialGradient id="pinkLight" cx="34%" cy="26%" r="54%">
+      <stop stop-color="#ff3d81" stop-opacity=".72"/>
+      <stop offset=".38" stop-color="#b7ff3c" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="1000" fill="url(#e2)"/>
+  <rect width="1400" height="1000" fill="url(#pinkLight)"/>
+  <g opacity=".22">
+    <path d="M120 220h1160v560H120z" fill="none" stroke="#fff" stroke-width="2"/>
+    <path d="M220 120h960v760H220z" fill="none" stroke="#6cf4ff" stroke-width="2"/>
+  </g>
+  <g transform="translate(0 12)">
+    <path d="M450 690c80-205 162-332 246-382 96 62 179 188 250 382z" fill="#151b25"/>
+    <path d="M560 728h280l-34 96H594z" fill="#090b10"/>
+    <path d="M694 308c-42 99-105 166-188 201l380 2c-85-36-149-103-192-203z" fill="#252c37"/>
+    <path d="M602 568h196M634 636h132" stroke="#b7ff3c" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="892" cy="332" r="58" fill="#6cf4ff" opacity=".78"/>
+  </g>
+</svg>

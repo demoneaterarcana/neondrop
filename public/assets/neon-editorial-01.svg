@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Night commute kit editorial">
+  <defs>
+    <linearGradient id="e1" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#06070b"/>
+      <stop offset=".48" stop-color="#13202b"/>
+      <stop offset="1" stop-color="#10130d"/>
+    </linearGradient>
+    <radialGradient id="light" cx="62%" cy="30%" r="48%">
+      <stop stop-color="#b7ff3c" stop-opacity=".75"/>
+      <stop offset=".35" stop-color="#6cf4ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1400" height="1000" fill="url(#e1)"/>
+  <rect width="1400" height="1000" fill="url(#light)"/>
+  <g stroke="#fff" stroke-opacity=".08">
+    <path d="M0 760h1400M0 820h1400M0 880h1400"/>
+    <path d="M120 0v1000M360 0v1000M600 0v1000M840 0v1000M1080 0v1000M1320 0v1000"/>
+  </g>
+  <path d="M620 188h168l88 132 68 420H464l68-420z" fill="#151b25"/>
+  <path d="M620 188h168l-42 130H662z" fill="#232c39"/>
+  <path d="M704 318v422" stroke="#b7ff3c" stroke-width="14" stroke-linecap="round"/>
+  <path d="M548 514h312M522 612h364" stroke="#6cf4ff" stroke-opacity=".65" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="1032" cy="250" r="88" fill="#ff3d81" opacity=".82"/>
+</svg>
